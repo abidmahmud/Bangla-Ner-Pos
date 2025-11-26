@@ -1,0 +1,10 @@
+transformers
+torch
+pandas
+scikit-learn
+numpy
+fastapi
+uvicorn
+Jinja2
+pickle
+pydantic
